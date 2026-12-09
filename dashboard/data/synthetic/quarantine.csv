@@ -1,4 +1,4 @@
 reject_reason,count
-orphan_account,118
-negative_amount,111
-duplicate_transaction_id,52
+orphan_account,175
+negative_amount,96
+duplicate_transaction_id,47
