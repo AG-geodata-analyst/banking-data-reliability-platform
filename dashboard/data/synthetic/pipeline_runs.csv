@@ -1,2 +1,2 @@
 run_id,dag_id,started_at,finished_at,status,records_extracted,records_loaded,records_quarantined,duration_seconds
-1,banking_daily_etl,2026-12-19 09:46:09.879954+00:00,2026-12-19 09:46:37.325182+00:00,success,10000,9702,304,27.45
+1,banking_daily_etl,2026-12-20 09:50:45.031720+00:00,2026-12-20 09:51:03.702633+00:00,success,10000,9705,302,18.67
